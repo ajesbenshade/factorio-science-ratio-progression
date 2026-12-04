@@ -1,0 +1,77 @@
+[
+  {
+    "file": "blueprints/belt-balancers.txt",
+    "label": "BeltBalancer",
+    "blueprints": 288,
+    "entities": 30985,
+    "samples": [
+      "1 to 3",
+      "1 to 5",
+      "1 to 6",
+      "1 to 7",
+      "1 to 8",
+      "1 to 9"
+    ]
+  },
+  {
+    "file": "blueprints/brians-trains-2.0.txt",
+    "label": "Brian's Trains (v5.14)",
+    "blueprints": 137,
+    "entities": 21772,
+    "samples": [
+      "Double-Rail (straight)",
+      "Double-Rail Junction (U-turn)",
+      "Double-Rail Junction (placeholder)",
+      "Double-Rail Junction (elbow)",
+      "Double-Rail Crossing",
+      "Double-Rail (straight)"
+    ]
+  },
+  {
+    "file": "blueprints/factory-blueprints-2.0.txt",
+    "label": "Factory Blueprints",
+    "blueprints": 36,
+    "entities": 3527,
+    "samples": [
+      "Simple Miner",
+      "Big Miner",
+      "Mega Miner",
+      "Basic Uranium Miner",
+      "Plate Production",
+      "Electric Plate Production"
+    ]
+  },
+  {
+    "file": "blueprints/mall-2.0-blueprint.txt",
+    "label": "Blueprint",
+    "blueprints": 1,
+    "entities": 2418,
+    "samples": [
+      "Untitled blueprint"
+    ]
+  },
+  {
+    "file": "blueprints/nuclear-power-2.0.txt",
+    "label": "U.Power",
+    "blueprints": 2,
+    "entities": 5755,
+    "samples": [
+      "U.Power Output:480MW",
+      "U.Power Output:2GW"
+    ]
+  },
+  {
+    "file": "blueprints/tileable-science-1-2.txt",
+    "label": "Tileable Science - Early/Mid Game v0.17",
+    "blueprints": 9,
+    "entities": 2083,
+    "samples": [
+      "Automation Science 1.5/s",
+      "Automation Science 1.5/s (Gear-input)",
+      "Chemical Science 0.75/s",
+      "Logistic Science 1.5/s",
+      "Logistic Science 1.5/s (Gear-input)",
+      "Military Science 0.75/s"
+    ]
+  }
+]

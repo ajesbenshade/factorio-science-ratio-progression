@@ -22,7 +22,8 @@ The original detailed [science ratio presentation](./factorio_science_ratio_prog
 - Production principles that remain useful as designs change
 - A science-pack tile ratio baseline
 - Curated Factorio Prints blueprint strings for science, mall, oil, belts, rail, and nuclear power
-- A no-module smelting capacity calculator
+- Calculators for smelting, science scaling, train throughput, and full oil cracking
+- Decoded blueprint-book inventory with nested blueprint counts and entity totals
 - Version warnings, source attribution, and source links for every blueprint
 
 ## Blueprint provenance
