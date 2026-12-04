@@ -16,6 +16,8 @@ The original detailed [science ratio presentation](./factorio_science_ratio_prog
 
 ## What is included
 
+- Guided factory setup for campaign, Factorio version, logistics style, and SPM target
+- A personalized blueprint order and locally persisted build-path checklist
 - Six-phase base progression with explicit exit gates
 - Production principles that remain useful as designs change
 - A science-pack tile ratio baseline
